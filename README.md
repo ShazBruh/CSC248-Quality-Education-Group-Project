@@ -1,43 +1,27 @@
-# CSC248-Quality-Education-Group-Project
-A CSC248 (Fundamental of Data Structures) course coding project of semester 3 CSC110 UiTM Perlis students.
+# CSC248-Quality-Education-Group-Project ()
+A CSC248 (Fundamental of Data Structures) course coding project of semester 3 CSC110 UiTM Perlis students. We are making a project caled CAREER & OCCUPATIONAL MATCHING VIA PERSONALITY & STUDY SYSTEM (COMPASS). In a nutshell, this system helps students or graduates to choose their careers based on the evaluation given by the system's algorithm.
 
 > [!IMPORTANT]
-> Proposal is Urgent! (Due Week 10)
+> Complete this project ASAP! (Due Week 14)
 
-## Group Project Proposal
-1. Write a scenario or case study that aligns with the our SDG (Quality Education).
-2. Define suitable classes, attributes and methods.
-3. Prepare an input file with a minimum of 20 records.
-4. Propose and discuss at least FIVE (5) processes that logically apply to the data (insertion, removal, searching, updating, and traversing) using different data structures.
-5. Explain the suitability of the two appropriate data structures for organizing the data:
-> - The primary data structure used should be LinkedList.
->
-> - The secondary data structure should be Queue or Stack
+## Task Distribution
+- Shazwan: Develop the hardest parts (Main implemenetation, .txt record listings and Utility class)
+- Kamil: Construct Data structures ADT classes (Node, LinkedList, Stack and Queue classes)
+- Firash: Construct basic ADTs and UI wrapper (User, Question, History, Career, and UI classes)
+- Haziq: Make report, presentation slide and test the system. Task will explained in detail in WhatsApp
+- Amsyar: Make report, presentation slide and test the system. Task will explained in detail in WhatsApp
 
-## Proposal Report
-1. Front cover (proposed title, list of group members name, student no., contact no.)
-2. Introduction
-> - SDG alignment: state the assigned SDG.
->
-> - Scenario: a detailed case study describing a real-world problem that requires data management, the technical solution proposed using data structures.
-3. Objective: list the goals to be achieved within this scenario.
-> - Complete class definition with attributes and methods
->
-> - Sample records: A preview of the minimum 20 records
-4. Proposed data operations (The 5 Processes)
-> - Discuss how the data will be manipulated. E.g.: Read data of …(Object Class)… from an input text file named …(filename.txt)… and store the data into LinkedList data structure to ready for further data organisation and management.
-> 
-> - Process 1
->
-> - Process 2
-> 
-> - Process 3
-> 
-> - Process 4
-> 
-> - Process 5
-5. Technical Analysis of Data Structures
-> - Discuss the suitability of using a dynamic Linked List for the main data collection.
->
-> - Discuss the suitability of using the choice of secondary data structure that complements the Linked List for specific processes.
-6. References
+## Detailed Overview for KAMIL
+Do not use AI to construct Data Structure ADTs. You may refer to the classes given in previous practices inside Madam Nora Yanti's folder in UFuture. By refer, I do NOT mean copy and pasting, but rather rewrite it back and make some few adjustments. Node, LinkedList and Queue should be available in the folder, except Stack class. You should construct the Stack class by yourself, but if you understand what have you done in Node, LinkedList and Queue class, you should be able to construct the Stack class easily. Below are the required classes for class Stack:
+1. push(E data): Push/insert data into the stack
+2. pop(): Return the first(top) occurrence of data in the stack, and removing it.
+3. peek(): Return the first(top) occurence of data in the stack, but does NOT remove it.
+4. isEmpty(): Returns boolean; true if there are no data, false if there are at least ONE data inside the stack.
+
+## Detailed Overview for FIRSH
+Do not use AI to construct class ADTs. Compared to Kamil, your are slightly easier. Based on the ERD, construct the User, Question, History, Career and UI classes. Other than class UI, all of them are basic classes with constructors, adders, getters and printers without any complex processes. Do note that:
+- An attribute inside History is using a data type Question, so make sure to construct class Question first.
+- Class Question and Career will be used to load questions.txt and careers.txt. Just a heads up.
+- Class User may look intimidating. To test, do NOT feed to an AI and ask it to check. Instead, debug yourself by constructing a main() method and check if the classes are usable.
+
+For the UI wrapper class, we will be using Java's built in JOptionPane. Refer to https://www.geeksforgeeks.org/java/java-joptionpane/ and make a static methods that "wraps" or simplify the built-in methods. A simple analogy for wrapper methods is a TV's remote control. User don't want to know the insides or how it actually works. User want to use the remote control by simply pushing buttons on it. Simple. Refer to Shazwan's branch for example wrapper methods.
