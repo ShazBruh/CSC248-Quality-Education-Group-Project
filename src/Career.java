@@ -7,7 +7,7 @@ public class Career {
   // Constructor
   public Career (String careerName, String primaryBias,
                  String secondaryBias, String shortDesc) {
-  // Getter
+  // Getters
   public String getCareerName() {
     return careerName;
   }
